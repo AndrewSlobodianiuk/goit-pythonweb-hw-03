@@ -1,0 +1,11 @@
+services:
+    web:
+        build: .
+        volumes:
+            - .:/app
+            - ./goit_pythonweb_hw_03/storage:/app/goit_pythonweb_hw_03/storage
+        ports:
+            - "3000:3000"
+
+volumes:
+  msg_data: {}
